@@ -97,6 +97,8 @@ abstract class FeedBase extends ElementList implements FeedInterface
      * Handle null or array values for $this->element by initializing
      * with $this->emptyXml, and importing the array with
      * Element::fromArray() if necessary.
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup(): void
     {

@@ -76,6 +76,8 @@ abstract class Horde_Feed_Base extends Horde_Xml_Element_List
      *
      * @see Horde_Xml_Element::__wakeup
      * @see Horde_Xml_Element::fromArray
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup()
     {
